@@ -1,0 +1,60 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    line-height:1.6;
+    background:linear-gradient(
+        to right,
+        #0ca9ac,
+        #136af7,
+        #670ecc
+    );
+    color:white;
+}
+
+.header{
+    background:#4e3131;
+    text-align:center;
+    padding:40px;
+}
+
+.section{
+    width:80%;
+    margin:auto;
+    padding:40px 0;
+}
+
+.section h2{
+    margin-bottom:20px;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill{
+    background:#333;
+    padding:10px 15px;
+    border-radius:5px;
+}
+
+.card{
+    background:white;
+    color:black;
+    padding:20px;
+    margin-top:15px;
+    border-radius:10px;
+}
+
+.footer{
+    background:#333;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
